@@ -9,8 +9,6 @@ export const OPERATOR = {
   homeLabel: 'pngrtz.com',
 } as const;
 
-export const COPYRIGHT_YEAR = 2026;
-
 export const LEGAL_UPDATED = '2026-12-02';
 
 const EMAIL_CODES = [

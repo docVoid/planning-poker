@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { COPYRIGHT_YEAR, OPERATOR } from '@/lib/legal';
+import { OPERATOR } from '@/lib/legal';
 import { useT } from '@/lib/use-translations';
 
 const LINK_CLASS = 'underline decoration-2 underline-offset-4 hover:decoration-primary';
@@ -15,7 +15,7 @@ export function SiteFooter({ compact = false }: { compact?: boolean }) {
       }`}
     >
       <span>
-        © {COPYRIGHT_YEAR} {OPERATOR.name}
+        © {new Date().getFullYear()} {OPERATOR.name}
       </span>
       <nav aria-label={legal.ui.footerLabel} className="flex gap-5 font-semibold text-ink">
         <Link href="/imprint" className={LINK_CLASS}>
