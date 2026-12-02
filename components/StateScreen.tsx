@@ -4,6 +4,7 @@ import { useT } from '@/lib/use-translations';
 import { Button, LinkButton } from './Button';
 import { Card } from './Card';
 import { CardFan } from './CardFan';
+import { SiteFooter } from './SiteFooter';
 import { SiteHeader } from './SiteHeader';
 
 export type StateKind = 'removed' | 'notfound' | 'connecting';
@@ -65,6 +66,7 @@ export function StateScreen({ kind, onPrimary }: { kind: StateKind; onPrimary?: 
           </div>
         </div>
       </main>
+      <SiteFooter compact />
     </div>
   );
 }

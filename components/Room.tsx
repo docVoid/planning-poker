@@ -9,6 +9,7 @@ import type { ReadyRoomSnapshot, RoomSnapshot } from '@/lib/snapshot';
 import { type Flight, FlyingCard } from './FlyingCard';
 import { Hand } from './Hand';
 import { RoomHeader } from './RoomHeader';
+import { SiteFooter } from './SiteFooter';
 import { NewRoundButton, StatusBar } from './StatusBar';
 import { Table } from './Table';
 
@@ -83,6 +84,7 @@ export function RoomView({ snapshot }: { snapshot: ReadyRoomSnapshot }) {
         compact={compact}
         onPick={playCard}
       />
+      <SiteFooter compact />
       {flight && <FlyingCard key={flight.key} flight={flight} targetRef={selfSlotRef} onDone={() => setFlight(null)} />}
     </div>
   );

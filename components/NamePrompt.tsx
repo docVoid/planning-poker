@@ -7,6 +7,7 @@ import { useT } from '@/lib/use-translations';
 import type { RoomConfig } from '@/lib/protocol';
 import { Button } from './Button';
 import { CardFan } from './CardFan';
+import { SiteFooter } from './SiteFooter';
 import { SiteHeader } from './SiteHeader';
 import { TextField } from './TextField';
 
@@ -76,6 +77,7 @@ export function NamePrompt({ code, peek, onSubmit }: NamePromptProps) {
           </form>
         </section>
       </main>
+      <SiteFooter compact />
     </div>
   );
 }

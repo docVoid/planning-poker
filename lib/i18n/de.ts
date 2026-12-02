@@ -1,3 +1,4 @@
+import { legalDe } from './legal-de';
 import type { Translations } from './en';
 
 export const de: Translations = {
@@ -87,4 +88,5 @@ export const de: Translations = {
     retry: 'Nochmal versuchen',
     backHome: 'Zur Startseite',
   },
+  legal: legalDe,
 };

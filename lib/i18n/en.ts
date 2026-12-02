@@ -1,3 +1,4 @@
+import { legalEn } from './legal-en';
 import type { DeckId } from '../decks';
 
 export const en = {
@@ -87,6 +88,7 @@ export const en = {
     retry: 'Try again',
     backHome: 'Back to start',
   },
+  legal: legalEn,
 };
 
 export type Translations = typeof en;
