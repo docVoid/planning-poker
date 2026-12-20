@@ -83,7 +83,7 @@ export function StatusBar({ snapshot, compact, onNewRound }: StatusBarProps) {
         (isHost ? (
           <NewRoundButton onClick={onNewRound} primary />
         ) : (
-          <span className="max-w-[200px] shrink-0 text-right text-sm text-muted">{t.room.waitHost}</span>
+          <span className="shrink-0 whitespace-nowrap text-right text-sm text-muted">{t.room.waitHost}</span>
         ))}
     </div>
   );
